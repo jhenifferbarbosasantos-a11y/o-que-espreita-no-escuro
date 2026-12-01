@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Que Espreita no Escuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="menu" class="overlay">
+    <h1>O QUE ESPREITA<br>NO ESCURO</h1>
+    <p>Ele sabe que você voltou.</p>
+    <button id="startButton">INICIAR JOGO</button>
+    <p class="small">Use WASD para andar · Mouse para olhar</p>
+  </div>
+
+  <div id="game">
+    <canvas id="screen"></canvas>
+
+    <div id="hud">
+      <div class="status">
+        <span>LAN TERNA</span>
+        <div class="bar"><div id="batteryBar"></div></div>
+      </div>
+      <div class="status">
+        <span>LUCIDEZ</span>
+        <div class="bar"><div id="sanityBar"></div></div>
+      </div>
+    </div>
+
+    <div id="message"></div>
+    <div id="crosshair">+</div>
+    <div id="interaction">Pressione E para interagir</div>
+    <div id="pauseMessage">PAUSADO<br><small>Pressione ESC para continuar</small></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
