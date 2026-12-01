@@ -1,0 +1,1 @@
+**O Que Espreita no Escuro** é um jogo de terror psicológico em primeira pessoa, onde você precisa explorar uma casa misteriosa, descobrir segredos e sobreviver a uma presença que observa cada movimento seu. Na escuridão, nem tudo é o que parece.
