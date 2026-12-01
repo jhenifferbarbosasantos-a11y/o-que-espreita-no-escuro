@@ -1,0 +1,163 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050505;
+  color: #ddd;
+  font-family: Georgia, serif;
+  overflow: hidden;
+}
+
+#game {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse, #242424 0%, #080808 65%, #000 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 10;
+}
+
+.overlay h1 {
+  color: #b9b9b9;
+  font-size: clamp(32px, 6vw, 70px);
+  letter-spacing: 8px;
+  text-shadow: 0 0 18px #777;
+  animation: flicker 4s infinite;
+}
+
+.overlay p {
+  margin-top: 25px;
+  color: #888;
+  letter-spacing: 3px;
+}
+
+button {
+  margin-top: 40px;
+  padding: 15px 35px;
+  border: 1px solid #777;
+  background: #111;
+  color: #ddd;
+  cursor: pointer;
+  letter-spacing: 3px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #333;
+  box-shadow: 0 0 20px #555;
+}
+
+.small {
+  font-size: 12px;
+}
+
+#hud {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 220px;
+}
+
+.status {
+  margin-bottom: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #bbb;
+}
+
+.bar {
+  height: 7px;
+  background: #292929;
+  margin-top: 5px;
+}
+
+.bar div {
+  height: 100%;
+  width: 100%;
+  background: #aaa;
+  transition: width 0.2s;
+}
+
+#sanityBar {
+  background: #8d7777;
+}
+
+#crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ddd;
+  font-size: 20px;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+#message {
+  position: absolute;
+  bottom: 15%;
+  width: 100%;
+  text-align: center;
+  color: #ddd;
+  font-size: 19px;
+  text-shadow: 0 0 8px #000;
+  pointer-events: none;
+}
+
+#interaction {
+  position: absolute;
+  bottom: 8%;
+  width: 100%;
+  text-align: center;
+  font: 12px Arial, sans-serif;
+  color: #aaa;
+  display: none;
+}
+
+#pauseMessage {
+  display: none;
+  position: absolute;
+  inset: 0;
+  background: #000b;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  font-size: 35px;
+  letter-spacing: 5px;
+}
+
+#pauseMessage small {
+  margin-top: 20px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+@keyframes flicker {
+  0%, 18%, 22%, 60%, 64%, 100% { opacity: 1; }
+  20%, 62% { opacity: 0.65; }
+}
